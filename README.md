@@ -9,7 +9,7 @@
 5. **Логування та обробка помилок (`logging`)**: Усі винятки при обході чи копіюванні обробляються блоками `try...except` та фіксуються в логах, а перебіг виконання відображається у консолі.
 
 ```console
-python task-1.py -s /path/to/source_folder -o /path/to/output_folder
+python task-1.py -s c:\src\GoIt\goit-cs-hw-04\ -o c:\src\GoIt\goit-cs-hw-05\test_result
 ```
 
 <br />
